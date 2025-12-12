@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+*/node_modules/
+
+# Variables de entorno
+.env
+backend/.env
+frontend/.env
+
+# Build
+build/
+dist/
+frontend/build/
+backend/dist/
