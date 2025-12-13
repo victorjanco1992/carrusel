@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Upload, Play, Pause, Trash2, Monitor, Settings } from 'lucide-react';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001/api';
+const API_URL = process.env.REACT_APP_API_URL;
 
 export default function PromoCarousel() {
   const [images, setImages] = useState([]);
